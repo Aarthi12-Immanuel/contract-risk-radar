@@ -1,0 +1,1 @@
+export const GEMINI_KEY = 'AIzaSyARNIwNZF8qWlbd1V_jczS3ConluPaUXoc'
